@@ -1,0 +1,54 @@
+/* Comptador */
+#contador {
+    font-size: 28px;
+    margin-top: 20px;
+}
+
+/* Pluja de pètals */
+.petals-container {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Carta */
+.carta {
+    width: 200px;
+    height: 120px;
+    margin: 40px auto;
+    position: relative;
+    cursor: pointer;
+}
+
+.sobre {
+    width: 100%;
+    height: 100%;
+    background: #ff4d6d;
+    position: absolute;
+    border-radius: 10px;
+}
+
+.missatge-carta {
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    right: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+}
+
+/* Mini joc */
+.joc {
+    margin-top: 50px;
+}
+
+.boto-joc {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+}

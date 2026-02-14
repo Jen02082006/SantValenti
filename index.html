@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/833/833472.png">
+
+    <meta charset="UTF-8">
+    <title>El Nostre Sant Valentí</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script>
+var password = "21122023";
+
+var entrada = prompt("Introdueix la contrasenya 💖");
+
+if (entrada !== password) {
+    alert("Contrasenya incorrecta 😏");
+    window.location = "https://google.com";
+}
+</script>
+
+<div class="cors-container"></div>
+<div class="petals-container"></div>
+
+<audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<button class="musica-btn" onclick="toggleMusic()">🎵 Música</button>
+
+<h1 class="titol">💖 Feliç Sant Valentí 💖</h1>
+
+<h2 id="contador"></h2>
+
+<div class="menu">
+    <a href="nota.html" class="boto">💌 Nota</a>
+    <a href="records.html" class="boto">📸 Records</a>
+</div>
+
+<!-- Carta animada -->
+<div class="carta" onclick="obrirCarta()">
+    <div class="sobre"></div>
+    <div class="missatge-carta">Per sempre nosaltres 💞</div>
+</div>
+
+<div class="cor-gegant" onclick="sorpresa()">❤️</div>
+
+<script src="script.js"></script>
+</body>
+</html>
